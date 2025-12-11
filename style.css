@@ -1,0 +1,58 @@
+/* Фон сторінки */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    background: linear-gradient(135deg, #6fd3ff, #66b7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Блок-візитка */
+.card {
+    background: white;
+    padding: 35px 40px;
+    width: 320px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+
+    position: relative;
+    animation: float 3s ease-in-out infinite;
+}
+
+.card h1 {
+    margin-top: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.card p {
+    font-size: 15px;
+    color: #444;
+}
+
+/* Кнопка */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #6da8ff;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #4b8cff;
+    transform: scale(1.05);
+}
+
+/* Анімація "плавання" */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
